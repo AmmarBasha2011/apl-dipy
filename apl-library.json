@@ -1,0 +1,20 @@
+{
+  "name": "dipy",
+  "package": "dipy",
+  "version": "1.0.0",
+  "title": "مكتبة dipy — مكتبة dipy للغة APL للغة APL",
+  "description": "مكتبة dipy للغة APL. كلمات عربية للغة APL تلف حزمة dipy.",
+  "entry": "dipy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dipy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dipy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dipy"
+}

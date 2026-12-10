@@ -3,7 +3,7 @@
  "package": "dipy",
  "version": "1.0.0",
  "title": "مكتبة dipy للغة APL",
- "description": "مكتبة dipy للغة APL. كلمات عربية للغة APL تلف حزمة dipy.",
+ "description": "تحليل صور الرنين المغناطيسي للانتشار بأسماء عربية: خرائط الإسناد ومقاطع الألياف.",
  "entry": "dipy_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
